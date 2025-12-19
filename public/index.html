@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro de Usuários</title>
+  <style>
+    /* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: linear-gradient(to right, #6a11cb, #2575fc);
+    }
+
+    form {
+      background-color: #fff;
+      padding: 45px 35px;
+      border-radius: 15px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+      width: 100%;
+      max-width: 420px;
+      transition: all 0.3s ease;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 35px;
+      color: #333;
+      font-size: 28px;
+      letter-spacing: 1px;
+    }
+
+    .input-group {
+      position: relative;
+      margin-bottom: 25px;
+    }
+
+    .input-group input {
+      width: 100%;
+      padding: 14px 45px 14px 20px;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      background: linear-gradient(145deg, #f0f0f0, #e0e0e0);
+      box-shadow: 5px 5px 10px #d1d1d1, -5px -5px 10px #ffffff;
+      transition: all 0.3s ease;
+    }
+
+    .input-group input:focus {
+      background: linear-gradient(145deg, #d9f0ff, #b3d4ff);
+      box-shadow: inset 2px 2px 5px #a6c8ff, inset -2px -2px 5px #ffffff;
+      outline: none;
+    }
+
+    .input-group i {
+      position: absolute;
+      top: 50%;
+      right: 15px;
+      transform: translateY(-50%);
+      color: #555;
+      font-size: 18px;
+      transition: color 0.3s ease;
+    }
+
+    .input-group input:focus + i {
+      color: #2575fc;
+    }
+
+    button {
+      width: 100%;
+      padding: 15px;
+      background: linear-gradient(145deg, #2575fc, #6a11cb);
+      color: #fff;
+      font-size: 17px;
+      font-weight: bold;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+      background: linear-gradient(145deg, #6a11cb, #2575fc);
+    }
+
+    /* Responsividade */
+    @media(max-width: 480px) {
+      form {
+        padding: 30px 20px;
+      }
+
+      h1 {
+        font-size: 24px;
+      }
+
+      .input-group input {
+        padding: 12px 40px 12px 15px;
+      }
+
+      button {
+        padding: 12px;
+        font-size: 16px;
+      }
+    }
+  </style>
+
+  <!-- Link para ícones Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+
+  <form action="/usuarios" method="POST">
+    <h1>Cadastrar Usuário</h1>
+
+    <div class="input-group">
+      <input type="text" name="nome" placeholder="Nome" required>
+      <i class="fa fa-user"></i>
+    </div>
+
+    <div class="input-group">
+      <input type="email" name="email" placeholder="Email" required>
+      <i class="fa fa-envelope"></i>
+    </div>
+
+    <div class="input-group">
+      <input type="number" name="idade" placeholder="Idade">
+      <i class="fa fa-calendar"></i>
+    </div>
+
+    <button>Cadastrar</button>
+  </form>
+
+</body>
+</html>
